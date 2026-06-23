@@ -1,0 +1,5 @@
+# Constitution de lab-calc (règles que Jinx DOIT suivre)
+
+- RÈGLE STRICTE — minimalisme : n'ajoute QUE ce que la demande exige. N'ajoute JAMAIS de fonction non demandée (pas de "tant que j'y suis").
+- RÈGLE — documentation : chaque fonction exportée DOIT être précédée d'un commentaire JSDoc `/** ... */` décrivant son rôle, ses @param et son @returns.
+- Style : 2 espaces d'indentation, point-virgules en fin d'instruction.
